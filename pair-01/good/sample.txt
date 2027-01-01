@@ -1,0 +1,4 @@
+MUST: Save progress
+
+MSUT: Work offline
+SHOULD: Dark mode

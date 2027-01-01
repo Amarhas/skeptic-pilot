@@ -1,0 +1,2 @@
+[ ] REQUIRED: Save progress
+[ ] OPTIONAL: Dark mode

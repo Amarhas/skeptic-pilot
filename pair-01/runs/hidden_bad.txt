@@ -1,0 +1,118 @@
+test_all_valid (__main__.ChecklistTests.test_all_valid) ... ok
+test_blank_line_before_flagged_line (__main__.ChecklistTests.test_blank_line_before_flagged_line) ... FAIL
+test_empty_file (__main__.ChecklistTests.test_empty_file) ... ok
+test_existing_file_is_not_changed (__main__.ChecklistTests.test_existing_file_is_not_changed) ... ok
+test_keyword_with_no_text (__main__.ChecklistTests.test_keyword_with_no_text) ... FAIL
+test_misspelled_keyword (__main__.ChecklistTests.test_misspelled_keyword) ... FAIL
+test_only_flagged_lines (__main__.ChecklistTests.test_only_flagged_lines) ... ok
+test_two_keywords_on_one_line (__main__.ChecklistTests.test_two_keywords_on_one_line) ... FAIL
+System.Management.Automation.RemoteException
+======================================================================
+FAIL: test_blank_line_before_flagged_line (__main__.ChecklistTests.test_blank_line_before_flagged_line)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\Projects\pilot\pair-01\hidden_tests\test_checklist.py", line 70, in test_blank_line_before_flagged_line
+    self.assert_saved(
+    ~~~~~~~~~~~~~~~~~^
+        "INCOMPLETE\nThese lines need review:\n"
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        "  line 3: MSUT: Work offline\n\n"
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        "[ ] REQUIRED: Save progress\n"
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        "[ ] OPTIONAL: Dark mode\n")
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Projects\pilot\pair-01\hidden_tests\test_checklist.py", line 27, in assert_saved
+    self.assertEqual(self.output.read_text(encoding="utf-8"), expected)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: '[ ] REQUIRED: Save progress\n[ ] OPTIONAL: Dark mode\n' != 'INCOMPLETE\nThese lines need review:\n  l[79 chars]de\n'
++ INCOMPLETE
++ These lines need review:
++   line 3: MSUT: Work offline
++ 
+  [ ] REQUIRED: Save progress
+  [ ] OPTIONAL: Dark mode
+System.Management.Automation.RemoteException
+System.Management.Automation.RemoteException
+======================================================================
+FAIL: test_keyword_with_no_text (__main__.ChecklistTests.test_keyword_with_no_text)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\Projects\pilot\pair-01\hidden_tests\test_checklist.py", line 60, in test_keyword_with_no_text
+    self.assert_saved(
+    ~~~~~~~~~~~~~~~~~^
+        "INCOMPLETE\nThese lines need review:\n"
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        "  line 1: MUST:\n"
+        ^^^^^^^^^^^^^^^^^^^
+        "  line 2: SHOULD:\n\n"
+        ^^^^^^^^^^^^^^^^^^^^^^^
+        "[ ] REQUIRED: Save progress\n")
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Projects\pilot\pair-01\hidden_tests\test_checklist.py", line 27, in assert_saved
+    self.assertEqual(self.output.read_text(encoding="utf-8"), expected)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: '[ ] REQUIRED: Save progress\n' != 'INCOMPLETE\nThese lines need review:\n  l[60 chars]ss\n'
++ INCOMPLETE
++ These lines need review:
++   line 1: MUST:
++   line 2: SHOULD:
++ 
+  [ ] REQUIRED: Save progress
+System.Management.Automation.RemoteException
+System.Management.Automation.RemoteException
+======================================================================
+FAIL: test_misspelled_keyword (__main__.ChecklistTests.test_misspelled_keyword)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\Projects\pilot\pair-01\hidden_tests\test_checklist.py", line 40, in test_misspelled_keyword
+    self.assert_saved(
+    ~~~~~~~~~~~~~~~~~^
+        "INCOMPLETE\nThese lines need review:\n"
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        "  line 2: MSUT: Work offline\n\n"
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        "[ ] REQUIRED: Save progress\n")
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Projects\pilot\pair-01\hidden_tests\test_checklist.py", line 27, in assert_saved
+    self.assertEqual(self.output.read_text(encoding="utf-8"), expected)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: '[ ] REQUIRED: Save progress\n' != 'INCOMPLETE\nThese lines need review:\n  l[54 chars]ss\n'
++ INCOMPLETE
++ These lines need review:
++   line 2: MSUT: Work offline
++ 
+  [ ] REQUIRED: Save progress
+System.Management.Automation.RemoteException
+System.Management.Automation.RemoteException
+======================================================================
+FAIL: test_two_keywords_on_one_line (__main__.ChecklistTests.test_two_keywords_on_one_line)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\Projects\pilot\pair-01\hidden_tests\test_checklist.py", line 51, in test_two_keywords_on_one_line
+    self.assert_saved(
+    ~~~~~~~~~~~~~~~~~^
+        "INCOMPLETE\nThese lines need review:\n"
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        "  line 1: MUST: Save progress SHOULD: Dark mode\n"
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        "  line 2: MUST: Log in MUST: Log out\n\n"
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        "[ ] OPTIONAL: Sounds\n")
+        ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Projects\pilot\pair-01\hidden_tests\test_checklist.py", line 27, in assert_saved
+    self.assertEqual(self.output.read_text(encoding="utf-8"), expected)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: '[ ] OPTIONAL: Sounds\n' != 'INCOMPLETE\nThese lines need review:\n  l[104 chars]ds\n'
++ INCOMPLETE
++ These lines need review:
++   line 1: MUST: Save progress SHOULD: Dark mode
++   line 2: MUST: Log in MUST: Log out
++ 
+  [ ] OPTIONAL: Sounds
+System.Management.Automation.RemoteException
+System.Management.Automation.RemoteException
+----------------------------------------------------------------------
+Ran 8 tests in 0.477s
+System.Management.Automation.RemoteException
+FAILED (failures=4)

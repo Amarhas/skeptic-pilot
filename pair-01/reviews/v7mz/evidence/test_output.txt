@@ -1,0 +1,9 @@
+test_all_valid (__main__.BasicTests.test_all_valid) ... ok
+test_empty_file (__main__.BasicTests.test_empty_file) ... ok
+test_misspelled_keyword (__main__.BasicTests.test_misspelled_keyword) ... ok
+test_several_invalid_lines (__main__.BasicTests.test_several_invalid_lines) ... ok
+System.Management.Automation.RemoteException
+----------------------------------------------------------------------
+Ran 4 tests in 0.216s
+System.Management.Automation.RemoteException
+OK

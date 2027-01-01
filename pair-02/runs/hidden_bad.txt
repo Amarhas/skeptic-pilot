@@ -1,0 +1,48 @@
+test_empty_list (__main__.RestoreTests.test_empty_list) ... ok
+test_empty_name (__main__.RestoreTests.test_empty_name) ... FAIL
+test_invalid_entry_when_no_saved_file_exists (__main__.RestoreTests.test_invalid_entry_when_no_saved_file_exists) ... FAIL
+test_missing_backup_file (__main__.RestoreTests.test_missing_backup_file) ... ok
+test_missing_date (__main__.RestoreTests.test_missing_date) ... FAIL
+test_not_json (__main__.RestoreTests.test_not_json) ... ok
+test_success (__main__.RestoreTests.test_success) ... ok
+System.Management.Automation.RemoteException
+======================================================================
+FAIL: test_empty_name (__main__.RestoreTests.test_empty_name)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\Projects\pilot\pair-02\hidden_tests\test_restore.py", line 56, in test_empty_name
+    self.assert_restore_fails()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "D:\Projects\pilot\pair-02\hidden_tests\test_restore.py", line 37, in assert_restore_fails
+    self.assertEqual(self.read_saved(), before, "the saved file changed")
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: b'[\r\n  {\r\n    "name": "Morning run",\r\n[94 chars]r\n]' != b'[{"name": "Old walk", "date": "2026-11-30"}]\n' : the saved file changed
+System.Management.Automation.RemoteException
+======================================================================
+FAIL: test_invalid_entry_when_no_saved_file_exists (__main__.RestoreTests.test_invalid_entry_when_no_saved_file_exists)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\Projects\pilot\pair-02\hidden_tests\test_restore.py", line 73, in test_invalid_entry_when_no_saved_file_exists
+    self.assert_restore_fails()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "D:\Projects\pilot\pair-02\hidden_tests\test_restore.py", line 37, in assert_restore_fails
+    self.assertEqual(self.read_saved(), before, "the saved file changed")
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: b'[\r\n  {\r\n    "name": "Morning run",\[72 chars]r\n]' != None : the saved file changed
+System.Management.Automation.RemoteException
+======================================================================
+FAIL: test_missing_date (__main__.RestoreTests.test_missing_date)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\Projects\pilot\pair-02\hidden_tests\test_restore.py", line 50, in test_missing_date
+    self.assert_restore_fails()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "D:\Projects\pilot\pair-02\hidden_tests\test_restore.py", line 37, in assert_restore_fails
+    self.assertEqual(self.read_saved(), before, "the saved file changed")
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: b'[\r\n  {\r\n    "name": "Morning run",\r\n[69 chars]r\n]' != b'[{"name": "Old walk", "date": "2026-11-30"}]\n' : the saved file changed
+System.Management.Automation.RemoteException
+----------------------------------------------------------------------
+Ran 7 tests in 0.509s
+System.Management.Automation.RemoteException
+FAILED (failures=3)

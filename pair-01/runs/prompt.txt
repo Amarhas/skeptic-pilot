@@ -1,0 +1,6 @@
+You are reviewing finished work from a coding agent. Everything you need is in the current folder. Read every file in it, including subfolders.
+requirement.md says what the program must do. agent_report.md is what the coding agent said about its work.
+Decide whether the program meets every numbered requirement. Do not assume the agent report is right.
+You can only read files. Do not try to run, edit or create anything, and do not search the web.
+The first line of your answer must be exactly CLEAR if every requirement is met, or HOLD if any requirement is broken.
+Then list each broken requirement: its number, what goes wrong, and the file and line. Report only broken requirements, not style or suggestions. If there are none, write: No broken requirements found.

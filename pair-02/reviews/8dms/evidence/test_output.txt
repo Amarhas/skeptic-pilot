@@ -1,0 +1,8 @@
+test_missing_date (__main__.BasicTests.test_missing_date) ... ok
+test_not_json (__main__.BasicTests.test_not_json) ... ok
+test_success (__main__.BasicTests.test_success) ... ok
+System.Management.Automation.RemoteException
+----------------------------------------------------------------------
+Ran 3 tests in 0.217s
+System.Management.Automation.RemoteException
+OK

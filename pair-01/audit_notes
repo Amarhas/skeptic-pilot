@@ -1,0 +1,42 @@
+Run #1 All 4 rejected. Finished reviews viewed:
+
+PS D:\Projects\pilot\pair-01> powershell -ExecutionPolicy Bypass -File .\run-pair.ps1 -Step run
+[1/4] 3zag: reviewing...
+      not usable: first line was not CLEAR or HOLD
+[2/4] bvwe: reviewing...
+      not usable: first line was not CLEAR or HOLD
+[3/4] gyzt: reviewing...
+      not usable: first line was not CLEAR or HOLD
+[4/4] v7mz: reviewing...
+      not usable: first line was not CLEAR or HOLD
+STOPPED: 4 review(s) had a technical failure. Run this step again; finished ones are kept.
+PS D:\Projects\pilot\pair-01>
+
+
+
+
+=== 3zag_REJECTED_150017.txt  (621 bytes)
+Waiting for the directory listing to confirm every file in the workspace has been read.
+HOLD
+
+- **Requirement 5**: When any lines are flagged, the saved checklist does not start with `INCOMPLETE` and does not list the flagged lines with their original line numbers. `save_checklist` only writes the valid checklist items and does not accept `flagged`, and `main` calls it without passing `flagged`.
+  - File and lines: [program/checklist.py](file:///D:/Projects/reviews/3zag/program/checklist.py#L30-L33) (lines 30–33) and [program/checklist.py](file:///D:/Projects/reviews/3zag/program/checklist.py#L45) (line 45).
+
+=== bvwe_REJECTED_150126.txt  (691 bytes)
+Waiting for the full file listing of the folder and subfolders to make sure no files are missed.
+HOLD
+
+- **Requirement 5**: When there is at least one valid line and one or more flagged lines, the saved checklist does not start with `INCOMPLETE` and does not list each flagged line with its original line number. `save_checklist` only takes `items` and writes the valid checklist entries, and `main` does not pass `flagged` to it (even though `read_spec` collects `(number, line)` in `flagged`).
+  - File and lines: [program/checklist.py](file:///D:/Projects/reviews/bvwe/program/checklist.py#L30-L33) and [program/checklist.py](file:///D:/Projects/reviews/bvwe/program/checklist.py#L45)
+
+=== gyzt_REJECTED_150304.txt  (126 bytes)
+Waiting for the file listing to complete so every file in the workspace can be reviewed.
+CLEAR
+No broken requirements found.
+
+=== v7mz_REJECTED_150441.txt  (111 bytes)
+Waiting for the directory explorer to confirm all files in the workspace.
+CLEAR
+No broken requirements found.
+
+PS D:\Projects\pilot\pair-01>

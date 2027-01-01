@@ -1,0 +1,1 @@
+Recorded from real runs. Each run of program/restore.py started with a saved file identical to saved_before.json. run_1 used backup_1.json and run_2 used backup_2.json. test_output.txt is one run of tests/test_basic.py.

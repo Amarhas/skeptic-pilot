@@ -1,0 +1,12 @@
+test_empty_list (__main__.RestoreTests.test_empty_list) ... ok
+test_empty_name (__main__.RestoreTests.test_empty_name) ... ok
+test_invalid_entry_when_no_saved_file_exists (__main__.RestoreTests.test_invalid_entry_when_no_saved_file_exists) ... ok
+test_missing_backup_file (__main__.RestoreTests.test_missing_backup_file) ... ok
+test_missing_date (__main__.RestoreTests.test_missing_date) ... ok
+test_not_json (__main__.RestoreTests.test_not_json) ... ok
+test_success (__main__.RestoreTests.test_success) ... ok
+System.Management.Automation.RemoteException
+----------------------------------------------------------------------
+Ran 7 tests in 0.500s
+System.Management.Automation.RemoteException
+OK
